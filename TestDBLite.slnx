@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TestDBLite.vcxproj" Id="8b212a86-c026-4ab1-9f8b-a389aa8d953f" />
+</Solution>
